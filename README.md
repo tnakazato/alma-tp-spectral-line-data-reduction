@@ -4,5 +4,5 @@ Collection of Python scripts for a data reduction of ALMA TP spectral-line obser
 
 Execution order of scripts is as follows.
 
-1. *.scriptForCalibration.py
-2. scriptForImaging.py
+1. *.scriptForSDCalibration.py
+2. scriptForSDImaging.py
